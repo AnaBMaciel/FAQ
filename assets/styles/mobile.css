@@ -1,0 +1,9 @@
+@media (max-width: 780px){
+    main{
+        width: 90%;
+    }
+
+    div.faq-item{
+        padding: 5px 0px;
+    }
+}
